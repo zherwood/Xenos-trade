@@ -124,6 +124,29 @@ public final class Caravanserai {
         return s != null ? s : data.nearestStop(m.blockPosition(), 96, null);
     }
 
+    /** A stop the nearby caravan can take the player to. kind: 0 fare, 1 free passage, 2 free for good. */
+    public record Dest(CaravanData.Stop stop, int fare, int kind) {}
+
+    /** The destinations on offer, or null when no caravan stands near (empty: nowhere linked). */
+    public static List<Dest> destinations(ServerPlayer p) {
+        if (!CCConfig.RIDE.get()) return null;
+        CaravanMaster m = caravanNear(p, NEAR);
+        if (m == null) return null;
+        CaravanData data = CaravanData.get(p.serverLevel());
+        CaravanData.Stop from = origin(p, data, m);
+        if (from == null) return null;
+        long[] pass = passes(data, p.getUUID(), p.serverLevel().getGameTime());
+        List<Dest> out = new ArrayList<>();
+        for (CaravanData.Stop s : reachable(data, from.pos)) {
+            out.add(new Dest(s, fare(from.pos, s.pos), escorted(data, p.getUUID(), s.pos) ? 2 : pass[0] > 0 ? 1 : 0));
+        }
+        return out;
+    }
+
+    public static long passCount(ServerPlayer p) {
+        return passes(CaravanData.get(p.serverLevel()), p.getUUID(), p.serverLevel().getGameTime())[0];
+    }
+
     public static int list(ServerPlayer p) {
         if (!CCConfig.RIDE.get()) { Frontier.warn(p, "ride_off"); return 0; }
         CaravanMaster m = caravanNear(p, NEAR);

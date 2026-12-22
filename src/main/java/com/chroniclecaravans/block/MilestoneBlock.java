@@ -399,6 +399,10 @@ public class MilestoneBlock extends Block {
                 TownMenu.open(p, pos);
                 return;
             }
+            if (CCConfig.MENUS.get() && !p.isShiftKeyDown()) {
+                com.chroniclecaravans.frontier.Hub.open(p, pos, false);
+                return;
+            }
             p.sendSystemMessage(Component.translatable("msg.chroniclecaravans.stop_header", stop.displayName()).withStyle(ChatFormatting.GOLD));
             if (CCConfig.TOWNS.get() && !stop.village && Towns.at(server, pos) == null) {
                 Town town = data.town(pos);

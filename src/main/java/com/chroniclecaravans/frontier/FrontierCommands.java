@@ -123,7 +123,7 @@ public final class FrontierCommands {
     }
 
     /** /caravanorder: the books caravans can bring, and ordering one at the nearest stop. */
-    private static final class Orders {
+    static final class Orders {
         static int list(ServerPlayer p) {
             Frontier.say(p, "order_head", String.format("%.1f", com.chroniclecaravans.CCConfig.ORDER_MARKUP.get()));
             StringBuilder sb = new StringBuilder();

@@ -112,6 +112,12 @@ public final class Frontier {
             e.setCancellationResult(InteractionResult.SUCCESS);
             return;
         }
+        if (CCConfig.MENUS.get()) {
+            Hub.open(p, pos, true);
+            e.setCanceled(true);
+            e.setCancellationResult(InteractionResult.SUCCESS);
+            return;
+        }
         if (v == null) {
             p.displayClientMessage(Component.translatable("msg.chroniclecaravans.bell_type", typeName(type)).withStyle(ChatFormatting.GOLD), true);
             return;                                                // rings as usual
@@ -125,7 +131,7 @@ public final class Frontier {
         e.setCancellationResult(InteractionResult.SUCCESS);
     }
 
-    private static void claim(ServerLevel level, CaravanData data, List<Village> list, ServerPlayer p, BlockPos pos, VillageType type) {
+    static void claim(ServerLevel level, CaravanData data, List<Village> list, ServerPlayer p, BlockPos pos, VillageType type) {
         String me = Villages.ownerKey(p);
         List<Village> mine = Villages.ownedBy(list, me);
         int max = Villages.maxVillages(Villages.rank(data, p));
@@ -154,7 +160,7 @@ public final class Frontier {
         data.addXp(p, 10, "reason.chroniclecaravans.village_claim");
     }
 
-    private static void collect(ServerLevel level, CaravanData data, List<Village> list, Village v, ServerPlayer p) {
+    static void collect(ServerLevel level, CaravanData data, List<Village> list, Village v, ServerPlayer p) {
         if (p.isShiftKeyDown()) return;
         long now = level.getGameTime();
         int periods = (int) Math.min(Villages.MAX_PERIODS, (now - v.last) / Villages.PERIOD);

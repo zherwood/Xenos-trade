@@ -157,6 +157,9 @@ public final class CCConfig {
             .comment("The bell decides the jobs of the villagers of its village (a mining village has masons and toolsmiths...). Every adult villager gets one, and workstation blocks only pick among the village's own jobs.",
                     "Villagers with trade experience keep the job they have. Workstations are still needed for villagers to restock.")
             .define("villageJobs", true);
+    public static final ModConfigSpec.BooleanValue MENUS = B
+            .comment("Right-clicking a village bell or a milestone opens a menu (claim, collect, caravans, travel, books, professions, party). Sneak-click keeps the old behaviour. False: chat and commands only.")
+            .define("menus", true);
     public static final ModConfigSpec.BooleanValue RIDE = B
             .comment("Whether /caravanride sells passage to linked stops (with a caravan standing nearby).")
             .define("caravanRide", true);
