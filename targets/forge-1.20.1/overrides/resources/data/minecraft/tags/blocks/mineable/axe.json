@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "chroniclecaravans:inn_sign",
+    "chroniclecaravans:loading_dock",
+    "chroniclecaravans:trading_post",
+    "chroniclecaravans:hitching_post"
+  ]
+}

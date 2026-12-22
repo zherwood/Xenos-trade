@@ -1,0 +1,29 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "placed_milestone": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "chroniclecaravans:milestone"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "placed_milestone"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "chroniclecaravans:caravan_atlas",
+      "chroniclecaravans:inn_sign",
+      "chroniclecaravans:loading_dock",
+      "chroniclecaravans:trading_post",
+      "chroniclecaravans:hitching_post",
+      "chroniclecaravans:relay_charter"
+    ]
+  }
+}

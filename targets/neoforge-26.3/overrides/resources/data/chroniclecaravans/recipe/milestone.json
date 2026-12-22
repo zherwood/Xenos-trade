@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "L": "minecraft:lantern",
+    "E": "minecraft:emerald",
+    "S": "minecraft:stone_bricks"
+  },
+  "pattern": [
+    " L ",
+    " E ",
+    "SSS"
+  ],
+  "result": {
+    "id": "chroniclecaravans:milestone"
+  }
+}
