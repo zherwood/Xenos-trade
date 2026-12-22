@@ -1,0 +1,500 @@
+Downloading https://services.gradle.org/distributions/gradle-9.2.1-bin.zip
+............10%.............20%.............30%.............40%.............50%.............60%.............70%.............80%.............90%.............100%
+
+Welcome to Gradle 9.2.1!
+
+Here are the highlights of this release:
+ - Windows ARM support
+ - Improved publishing APIs
+ - Better guidance for dependency verification failures
+
+For more details see https://docs.gradle.org/9.2.1/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+Creating Minecraft artifacts without recompilation.
+
+> Task :createMinecraftArtifacts
+Loaded 135 artifacts from /home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/tmp/createMinecraftArtifacts/nfrt_artifact_manifest.properties
+[1m*** Started working on [4mdownloadManifest[23;0m[23;0m
+  ↓ https://piston-meta.mojang.com/mc/game/version_manifest_v2.json
+ [1m[92m✓[23;0m Completed [4mdownloadManifest[23;0m in 0.42s
+[1m*** Started working on [4mdownloadJson[23;0m[23;0m
+  ↓ https://piston-meta.mojang.com/mc/game/version_manifest_v2.json
+  ↓ https://piston-meta.mojang.com/v1/packages/8a56e718e635b6285e362744be29149f3402cc6c/26.3.json
+ [1m[92m✓[23;0m Completed [4mdownloadJson[23;0m in 0.08s
+[1m*** Started working on [4mdownloadClient[23;0m[23;0m
+[1m*** Started working on [4mdownloadServer[23;0m[23;0m
+  ↓ https://piston-data.mojang.com/v1/objects/e877b6a07acd633fb3bb475002175cec036e7b87/client.jar
+  ↓ https://piston-data.mojang.com/v1/objects/33680f5f2ac32864d6d7cf5e56a705fdb3e05f4c/server.jar
+ [1m[92m✓[23;0m Completed [4mdownloadServer[23;0m in 0.78s
+ [1m[92m✓[23;0m Completed [4mdownloadClient[23;0m in 1.00s
+[1m*** Started working on [4mpreProcessJar[23;0m[23;0m
+ ↳ Running external tool net.neoforged.installertools:installertools:4.0.17:fatjar
+ [1m[92m✓[23;0m Completed [4mpreProcessJar[23;0m in 2.39s
+[1m*** Started working on [4mbinaryPatch[23;0m[23;0m
+  [33mWARNING: [23;0mnet.neoforged.installertools:binarypatcher:4.0.17:fatjar is not present in the artifact manifest
+  ↓ https://maven.neoforged.net/releases/net/neoforged/installertools/binarypatcher/4.0.17/binarypatcher-4.0.17-fatjar.jar
+ ↳ Running external tool net.neoforged.installertools:binarypatcher:4.0.17:fatjar
+ [1m[92m✓[23;0m Completed [4mbinaryPatch[23;0m in 3.00s
+[1m*** Started working on [4mcopyUnpatchedClasses[23;0m[23;0m
+ [1m[92m✓[23;0m Completed [4mcopyUnpatchedClasses[23;0m in 2.51s
+[1m*** Started working on [4mapplyDevTransforms[23;0m[23;0m
+ ↳ Running external tool net.neoforged.installertools:installertools:4.0.12:fatjar
+ [1m[92m✓[23;0m Completed [4mapplyDevTransforms[23;0m in 2.63s
+Total runtime: 13.47s
+
+
+> Task :compileJava
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/GoodsTypes.java:5: error: cannot find symbol
+import net.minecraft.world.item.ArmorItem;
+                               ^
+  symbol:   class ArmorItem
+  location: package net.minecraft.world.item
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/GoodsTypes.java:6: error: cannot find symbol
+import net.minecraft.world.item.AxeItem;
+                               ^
+  symbol:   class AxeItem
+  location: package net.minecraft.world.item
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/GoodsTypes.java:11: error: cannot find symbol
+import net.minecraft.world.item.HoeItem;
+                               ^
+  symbol:   class HoeItem
+  location: package net.minecraft.world.item
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/GoodsTypes.java:13: error: cannot find symbol
+import net.minecraft.world.item.PickaxeItem;
+                               ^
+  symbol:   class PickaxeItem
+  location: package net.minecraft.world.item
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/GoodsTypes.java:15: error: cannot find symbol
+import net.minecraft.world.item.ShovelItem;
+                               ^
+  symbol:   class ShovelItem
+  location: package net.minecraft.world.item
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/GoodsTypes.java:16: error: cannot find symbol
+import net.minecraft.world.item.SwordItem;
+                               ^
+  symbol:   class SwordItem
+  location: package net.minecraft.world.item
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Professions.java:20: error: cannot find symbol
+import net.minecraft.world.entity.npc.Villager;
+                                     ^
+  symbol:   class Villager
+  location: package net.minecraft.world.entity.npc
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Villages.java:18: error: cannot find symbol
+import net.minecraft.world.entity.animal.IronGolem;
+                                        ^
+  symbol:   class IronGolem
+  location: package net.minecraft.world.entity.animal
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Villages.java:19: error: cannot find symbol
+import net.minecraft.world.entity.npc.Villager;
+                                     ^
+  symbol:   class Villager
+  location: package net.minecraft.world.entity.npc
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Frontier.java:23: error: cannot find symbol
+import net.minecraft.world.entity.npc.Villager;
+                                     ^
+  symbol:   class Villager
+  location: package net.minecraft.world.entity.npc
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Frontier.java:27: error: cannot find symbol
+import net.minecraft.world.level.GameRules;
+                                ^
+  symbol:   class GameRules
+  location: package net.minecraft.world.level
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Frontier.java:202: error: cannot find symbol
+    public static void onBreak(BlockEvent.BreakEvent e) {
+                                         ^
+  symbol:   class BreakEvent
+  location: class BlockEvent
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Frontier.java:270: error: cannot find symbol
+    public static BlockPos bellOf(ServerLevel level, Villager v) {
+                                                     ^
+  symbol:   class Villager
+  location: class Frontier
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Frontier.java:307: error: cannot find symbol
+    public static int tradeBlock(ServerLevel level, Villager v) {
+                                                    ^
+  symbol:   class Villager
+  location: class Frontier
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Villages.java:168: error: cannot find symbol
+    public static void assignJob(net.minecraft.world.entity.npc.Villager v, VillageType t, net.minecraft.util.RandomSource r) {
+                                                               ^
+  symbol:   class Villager
+  location: package net.minecraft.world.entity.npc
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/FrontierCommands.java:17: error: cannot find symbol
+import net.minecraft.world.entity.npc.Villager;
+                                     ^
+  symbol:   class Villager
+  location: package net.minecraft.world.entity.npc
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Hub.java:28: error: cannot find symbol
+import net.minecraft.world.inventory.ClickType;
+                                    ^
+  symbol:   class ClickType
+  location: package net.minecraft.world.inventory
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Hub.java:54: error: cannot find symbol
+        public void clicked(int slot, int button, ClickType type, Player player) {
+                                                  ^
+  symbol:   class ClickType
+  location: class Menu
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/GoodsTypes.java:35: error: cannot find symbol
+        if (item instanceof SwordItem || item instanceof ShieldItem || item instanceof ArmorItem || item instanceof TridentItem) return VillageType.MILITARY;
+                            ^
+  symbol:   class SwordItem
+  location: class GoodsTypes
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/GoodsTypes.java:35: error: cannot find symbol
+        if (item instanceof SwordItem || item instanceof ShieldItem || item instanceof ArmorItem || item instanceof TridentItem) return VillageType.MILITARY;
+                                                                                       ^
+  symbol:   class ArmorItem
+  location: class GoodsTypes
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/GoodsTypes.java:36: error: cannot find symbol
+        if (item instanceof PickaxeItem || item instanceof ShovelItem || item instanceof AxeItem) return VillageType.MINE;
+                            ^
+  symbol:   class PickaxeItem
+  location: class GoodsTypes
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/GoodsTypes.java:36: error: cannot find symbol
+        if (item instanceof PickaxeItem || item instanceof ShovelItem || item instanceof AxeItem) return VillageType.MINE;
+                                                           ^
+  symbol:   class ShovelItem
+  location: class GoodsTypes
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/GoodsTypes.java:36: error: cannot find symbol
+        if (item instanceof PickaxeItem || item instanceof ShovelItem || item instanceof AxeItem) return VillageType.MINE;
+                                                                                         ^
+  symbol:   class AxeItem
+  location: class GoodsTypes
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/GoodsTypes.java:37: error: cannot find symbol
+        if (item instanceof HoeItem) return VillageType.FARM;
+                            ^
+  symbol:   class HoeItem
+  location: class GoodsTypes
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Handbook.java:34: error: incompatible types: Optional<CompoundTag> cannot be converted to CompoundTag
+        CompoundTag given = data.frontier().getCompound("Handbook");
+                                                       ^
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Professions.java:71: error: incompatible types: Optional<CompoundTag> cannot be converted to CompoundTag
+        String s = Nbt.getString(data.frontier().getCompound("Professions"), player.toString());
+                                                            ^
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Professions.java:77: error: incompatible types: Optional<CompoundTag> cannot be converted to CompoundTag
+        CompoundTag all = data.frontier().getCompound("Professions");
+                                                     ^
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Professions.java:122: error: incompatible types: Optional<CompoundTag> cannot be converted to CompoundTag
+        CompoundTag all = data.frontier().getCompound("Kits");
+                                                     ^
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Professions.java:138: error: cannot find symbol
+        if (!CCConfig.PROFESSION_DISCOUNT.get() || !(e.getEntity() instanceof ServerPlayer p) || !(e.getTarget() instanceof Villager v)) return;
+                                                                                                                            ^
+  symbol:   class Villager
+  location: class Professions
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Professions.java:182: error: ClickEvent is abstract; cannot be instantiated
+        return Component.literal("[").append(o.title()).append("] ").withStyle(s -> s.withColor(color).withClickEvent(new ClickEvent(ClickEvent.Action.RUN_COMMAND, cmd)));
+                                                                                                                      ^
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Catalog.java:71: error: cannot find symbol
+        long day = level.getDayTime() / 24000L;
+                        ^
+  symbol:   method getDayTime()
+  location: variable level of type ServerLevel
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Catalog.java:88: error: incompatible types: Optional<CompoundTag> cannot be converted to CompoundTag
+        CompoundTag all = data.frontier().getCompound("Orders");
+                                                     ^
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Catalog.java:107: error: incompatible types: Optional<CompoundTag> cannot be converted to CompoundTag
+        CompoundTag all = data.frontier().getCompound("Orders");
+                                                     ^
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Catalog.java:120: error: incompatible types: Optional<CompoundTag> cannot be converted to CompoundTag
+        CompoundTag all = data.frontier().getCompound("Orders");
+                                                     ^
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/VillageMaps.java:57: error: incompatible types: Optional<CompoundTag> cannot be converted to CompoundTag
+        CompoundTag all = data.frontier().getCompound("Maps");
+                                                     ^
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Villages.java:64: error: cannot find symbol
+        return p.getTeam() != null ? p.getTeam().getName() : p.getGameProfile().getName();
+                                                                               ^
+  symbol:   method getName()
+  location: class GameProfile
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Villages.java:111: error: cannot find symbol
+        return level.dimension().location().toString();
+                                ^
+  symbol:   method location()
+  location: class ResourceKey<Level>
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Villages.java:180: error: cannot find symbol
+        net.minecraft.world.entity.npc.Villager v = com.chroniclecaravans.platform.Compat.create(net.minecraft.world.entity.net.minecraft.world.entity.EntityTypes.VILLAGER, level);
+                                      ^
+  symbol:   class Villager
+  location: package net.minecraft.world.entity.npc
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Villages.java:180: error: package net.minecraft.world.entity.net.minecraft.world.entity does not exist
+        net.minecraft.world.entity.npc.Villager v = com.chroniclecaravans.platform.Compat.create(net.minecraft.world.entity.net.minecraft.world.entity.EntityTypes.VILLAGER, level);
+                                                                                                                                                      ^
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Villages.java:258: error: incompatible types: Object cannot be converted to String
+        return VillageType.weighted(level.getBiome(pos).unwrapKey().map(k -> k.location().getPath()).orElse(""), pos);
+                                                                                                           ^
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Villages.java:258: error: cannot find symbol
+        return VillageType.weighted(level.getBiome(pos).unwrapKey().map(k -> k.location().getPath()).orElse(""), pos);
+                                                                              ^
+  symbol:   method location()
+  location: variable k of type ResourceKey<Biome>
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Villages.java:291: error: items has private access in Inventory
+        for (ItemStack s : p.getInventory().items) if (s.is(item)) n += s.getCount();
+                                           ^
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Villages.java:296: error: items has private access in Inventory
+        for (ItemStack s : p.getInventory().items) {
+                                           ^
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Villages.java:307: error: no suitable method found for drop(ItemStack,boolean)
+        if (!p.getInventory().add(stack)) p.drop(stack, false);
+                                           ^
+    method ServerPlayer.drop(ItemStack,boolean,Prediction) is not applicable
+      (actual and formal argument lists differ in length)
+    method ServerPlayer.drop(boolean) is not applicable
+      (actual and formal argument lists differ in length)
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Villages.java:311: error: cannot find symbol
+        return level.getEntitiesOfClass(Villager.class, new AABB(pos).inflate(SCAN)).size();
+                                        ^
+  symbol:   class Villager
+  location: class Villages
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Villages.java:317: error: cannot find symbol
+            if (m instanceof IronGolem) n++;
+                             ^
+  symbol:   class IronGolem
+  location: class Villages
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Frontier.java:319: error: cannot find symbol
+            for (Villager v : level.getEntitiesOfClass(Villager.class, p.getBoundingBox().inflate(48))) {
+                                                       ^
+  symbol:   class Villager
+  location: class Frontier
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Frontier.java:319: error: cannot find symbol
+            for (Villager v : level.getEntitiesOfClass(Villager.class, p.getBoundingBox().inflate(48))) {
+                 ^
+  symbol:   class Villager
+  location: class Frontier
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Frontier.java:347: error: cannot find symbol
+            for (Villager v : level.getEntitiesOfClass(Villager.class, p.getBoundingBox().inflate(8), x -> p.equals(x.getTradingPlayer()))) {
+                                                       ^
+  symbol:   class Villager
+  location: class Frontier
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Frontier.java:347: error: cannot find symbol
+            for (Villager v : level.getEntitiesOfClass(Villager.class, p.getBoundingBox().inflate(8), x -> p.equals(x.getTradingPlayer()))) {
+                                                                                                                     ^
+  symbol:   method getTradingPlayer()
+  location: variable x of type Entity
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Frontier.java:347: error: cannot find symbol
+            for (Villager v : level.getEntitiesOfClass(Villager.class, p.getBoundingBox().inflate(8), x -> p.equals(x.getTradingPlayer()))) {
+                 ^
+  symbol:   class Villager
+  location: class Frontier
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Frontier.java:360: error: cannot find symbol
+        if (!(e.getEntity() instanceof Villager v) || v.getAge() > -23000) return;      // not a newborn
+                                       ^
+  symbol:   class Villager
+  location: class Frontier
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Frontier.java:369: error: cannot find symbol
+        if (CCConfig.DISABLE_TRADER.get()) e.getServer().getGameRules().getRule(GameRules.RULE_DO_TRADER_SPAWNING).set(false, e.getServer());
+                                                                                ^
+  symbol:   variable GameRules
+  location: class Frontier
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/FrontierCommands.java:73: error: cannot find symbol
+        e.getDispatcher().register(Commands.literal("professionreset").requires(s -> s.hasPermission(2))
+                                                                                      ^
+  symbol:   method hasPermission(int)
+  location: variable s of type CommandSourceStack
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/FrontierCommands.java:79: error: cannot find symbol
+        e.getDispatcher().register(Commands.literal("bellcheck").requires(s -> s.hasPermission(2)).executes(FrontierCommands::bellCheck));
+                                                                                ^
+  symbol:   method hasPermission(int)
+  location: variable s of type CommandSourceStack
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/FrontierCommands.java:114: error: cannot find symbol
+        for (Villager v : level.getEntitiesOfClass(Villager.class, p.getBoundingBox().inflate(6))) {
+                                                   ^
+  symbol:   class Villager
+  location: class FrontierCommands
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/FrontierCommands.java:114: error: cannot find symbol
+        for (Villager v : level.getEntitiesOfClass(Villager.class, p.getBoundingBox().inflate(6))) {
+             ^
+  symbol:   class Villager
+  location: class FrontierCommands
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Parties.java:23: error: cannot find symbol
+        String s = data.frontier().getCompound("Parties").getString(player.toString());
+                                                         ^
+  symbol:   method getString(String)
+  location: class Optional<CompoundTag>
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Parties.java:29: error: incompatible types: Optional<CompoundTag> cannot be converted to CompoundTag
+        CompoundTag all = data.frontier().getCompound("Parties");
+                                                     ^
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Parties.java:30: error: cannot find symbol
+        for (String k : all.getAllKeys()) {
+                           ^
+  symbol:   method getAllKeys()
+  location: variable all of type CompoundTag
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Parties.java:39: error: incompatible types: Optional<CompoundTag> cannot be converted to CompoundTag
+        CompoundTag all = data.frontier().getCompound("Parties");
+                                                     ^
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Parties.java:63: error: cannot find symbol
+        if (of(data, other.getUUID()) != null) { Frontier.warn(p, "party_other_in", other.getGameProfile().getName()); return 0; }
+                                                                                                          ^
+  symbol:   method getName()
+  location: class GameProfile
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Parties.java:65: error: cannot find symbol
+        Frontier.say(p, "party_invited", other.getGameProfile().getName());
+                                                               ^
+  symbol:   method getName()
+  location: class GameProfile
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Parties.java:66: error: cannot find symbol
+        Frontier.say(other, "party_invite", p.getGameProfile().getName(), party);
+                                                              ^
+  symbol:   method getName()
+  location: class GameProfile
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Parties.java:98: error: cannot find symbol
+            ServerPlayer o = p.getServer().getPlayerList().getPlayer(u);
+                              ^
+  symbol:   method getServer()
+  location: variable p of type ServerPlayer
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Parties.java:99: error: cannot find symbol
+            sb.append(sb.length() > 0 ? ", " : "").append(o != null ? o.getGameProfile().getName() : u.toString().substring(0, 8));
+                                                                                        ^
+  symbol:   method getName()
+  location: class GameProfile
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Caravanserai.java:86: error: incompatible types: Optional<CompoundTag> cannot be converted to CompoundTag
+        net.minecraft.nbt.CompoundTag all = data.frontier().getCompound("Passes");
+                                                                       ^
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Caravanserai.java:87: error: incompatible types: Optional<CompoundTag> cannot be converted to CompoundTag
+        net.minecraft.nbt.CompoundTag t = all.getCompound(id.toString());
+                                                         ^
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Caravanserai.java:88: error: incompatible types: Optional<Integer> cannot be converted to long
+        long n = t.getInt("N"), until = t.getLong("Until");
+                         ^
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Caravanserai.java:88: error: incompatible types: Optional<Long> cannot be converted to long
+        long n = t.getInt("N"), until = t.getLong("Until");
+                                                 ^
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Caravanserai.java:94: error: incompatible types: Optional<CompoundTag> cannot be converted to CompoundTag
+        net.minecraft.nbt.CompoundTag all = data.frontier().getCompound("Passes");
+                                                                       ^
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Caravanserai.java:105: error: cannot find symbol
+        return data.frontier().getCompound("Escorted").getCompound(id.toString()).contains(Long.toString(stop.asLong()));
+                                                      ^
+  symbol:   method getCompound(String)
+  location: class Optional<CompoundTag>
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Caravanserai.java:109: error: incompatible types: Optional<CompoundTag> cannot be converted to CompoundTag
+        net.minecraft.nbt.CompoundTag all = data.frontier().getCompound("Escorted");
+                                                                       ^
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Caravanserai.java:110: error: incompatible types: Optional<CompoundTag> cannot be converted to CompoundTag
+        net.minecraft.nbt.CompoundTag mine = all.getCompound(id.toString());
+                                                            ^
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Caravanserai.java:166: error: ClickEvent is abstract; cannot be instantiated
+                    .withClickEvent(new ClickEvent(ClickEvent.Action.RUN_COMMAND, cmd)))
+                                    ^
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Caravanserai.java:195: error: cannot find symbol
+        if (ty <= level.getMinBuildHeight()) { Frontier.warn(p, "ride_bad"); return 0; }
+                       ^
+  symbol:   method getMinBuildHeight()
+  location: variable level of type ServerLevel
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Hub.java:55: error: cannot find symbol
+            if (slot >= 0 && slot < grid && type == ClickType.PICKUP && player instanceof ServerPlayer sp) {
+                                                    ^
+  symbol:   variable ClickType
+  location: class Menu
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Hub.java:92: error: cannot find symbol
+            ItemStack fill = icon(Items.GRAY_STAINED_GLASS_PANE, Component.literal(" "));
+                                       ^
+  symbol:   variable GRAY_STAINED_GLASS_PANE
+  location: class Items
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Hub.java:177: error: items has private access in Inventory
+            for (ItemStack st : pl.getInventory().items) if (st.is(Items.EMERALD_BLOCK)) { block = st; break; }
+                                                 ^
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Hub.java:187: error: cannot find symbol
+        s.set(16, icon(Items.WHITE_BANNER, t("party"), t("party_lore")), pl -> party(pl, pos, bell));
+                            ^
+  symbol:   variable WHITE_BANNER
+  location: class Items
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Hub.java:248: error: cannot find symbol
+            case OUTLAW -> Items.BLACK_BANNER;
+                                ^
+  symbol:   variable BLACK_BANNER
+  location: class Items
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Hub.java:290: error: cannot find symbol
+            s.set(11, icon(Items.WHITE_BANNER, t("party_none"), t("party_none_lore")), null);
+                                ^
+  symbol:   variable WHITE_BANNER
+  location: class Items
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Hub.java:291: error: cannot find symbol
+            s.set(13, icon(Items.EMERALD, t("party_create"), t("party_create_lore", p.getGameProfile().getName())),
+                                                                                                      ^
+  symbol:   method getName()
+  location: class GameProfile
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Hub.java:292: error: cannot find symbol
+                    pl -> { Parties.create(pl, pl.getGameProfile().getName()); party(pl, pos, bell); });
+                                                                  ^
+  symbol:   method getName()
+  location: class GameProfile
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Hub.java:296: error: cannot find symbol
+                ServerPlayer o = p.getServer().getPlayerList().getPlayer(u);
+                                  ^
+  symbol:   method getServer()
+  location: variable p of type ServerPlayer
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Hub.java:297: error: cannot find symbol
+                members.add(Component.literal(o != null ? o.getGameProfile().getName() : u.toString().substring(0, 8)));
+                                                                            ^
+  symbol:   method getName()
+  location: class GameProfile
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Hub.java:299: error: cannot find symbol
+            s.set(11, icon(Items.WHITE_BANNER, Component.literal(name), members.toArray(new Component[0])), null);
+                                ^
+  symbol:   variable WHITE_BANNER
+  location: class Items
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Hub.java:311: error: cannot find symbol
+        for (ServerPlayer o : p.getServer().getPlayerList().getPlayers()) {
+                               ^
+  symbol:   method getServer()
+  location: variable p of type ServerPlayer
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/Hub.java:313: error: cannot find symbol
+            s.set(i++, icon(Items.PAPER, Component.literal(o.getGameProfile().getName())), pl -> { Parties.invite(pl, o); party(pl, pos, bell); });
+                                                                             ^
+  symbol:   method getName()
+  location: class GameProfile
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/world/Logistics.java:131: error: incompatible types: Object cannot be converted to String
+        s.type = VillageType.weighted(level.getBiome(s.pos).unwrapKey().map(k -> k.location().getPath()).orElse(""), s.pos);
+                                                                                                               ^
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/world/Logistics.java:131: error: cannot find symbol
+        s.type = VillageType.weighted(level.getBiome(s.pos).unwrapKey().map(k -> k.location().getPath()).orElse(""), s.pos);
+                                                                                  ^
+  symbol:   method location()
+  location: variable k of type ResourceKey<Biome>
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/world/Towns.java:264: error: cannot find symbol
+        net.minecraft.world.entity.npc.Villager v = Compat.create(net.minecraft.world.entity.EntityTypes.VILLAGER, level);
+                                      ^
+  symbol:   class Villager
+  location: package net.minecraft.world.entity.npc
+/home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/GoodsConfig.java:132: error: cannot find symbol
+                nbt = TagParser.parseTag(o.get("nbt").getAsString());
+                               ^
+  symbol:   method parseTag(String)
+  location: class TagParser
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+93 errors
+
+> Task :compileJava FAILED
+
+[Incubating] Problems report is available at: file:///home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler output below.
+  /home/runner/work/Xenos-trade/Xenos-trade/targets/neoforge-26.3/build/ported/java/com/chroniclecaravans/frontier/GoodsTypes.java:5: error: cannot find symbol
+  import net.minecraft.world.item.ArmorItem;
+                                 ^
+    symbol:   class ArmorItem
+    location: package net.minecraft.world.item
+  93 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to generate a Build Scan (powered by Develocity).
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 51s
+2 actionable tasks: 2 executed
